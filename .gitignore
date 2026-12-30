@@ -1,0 +1,11 @@
+# 不上传教材 PDF（版权归人民教育出版社）
+*.pdf
+教材/
+练习题/
+工具脚本/
+
+# 系统/编辑器杂项
+.DS_Store
+Thumbs.db
+desktop.ini
+.gitkeep
